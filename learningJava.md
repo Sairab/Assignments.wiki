@@ -1,6 +1,7 @@
 # Q NO 1 : What is class in java?
 # Class:
-     A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
+     A class can be defined as a template/blue print that describes the behaviors/states that
+ object of its type support.
 Syntax: 
 class MyClass {
     // field, constructor, and 
@@ -9,7 +10,9 @@ class MyClass {
 # QNO2:Difference  between Local & Class level veriables?
 
 # Local variables:  
-       Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
+       Variables defined inside methods, constructors or blocks are called local variables. 
+The variable will be declared and initialized within the method and the variable will be 
+destroyed when the method has completed.
 public class ClassVar {
   private static int classVariable;
 
